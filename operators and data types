@@ -1,0 +1,15 @@
+first_name = "hello i am huzaifa"
+last_name = "i am 16 years old"
+full_name = first_name+last_name
+example = "haa"*5
+
+print ("first_name :", first_name)
+print("last_name :", last_name)
+print("full_name :", full_name)
+print("string multiplied 5 times gives this result :", example)
+
+word = 'Coding'
+print("Length of string :", len (word))
+print("First Letter of string :", word[0])
+print("Last Letter of string :", word[5])
+print("string sliced :", word[0:3])
